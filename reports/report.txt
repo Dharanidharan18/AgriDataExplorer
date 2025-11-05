@@ -1,0 +1,4 @@
+The AgriData Explorer dashboard provides a powerful analytical view of India’s agricultural performance, enabling policymakers, 
+farmers, and researchers to identify growth opportunities and address productivity gaps.
+Through the integration of Python, MySQL , and Power BI, this project demonstrates how 
+technology can transform agricultural data into actionable insights paving the way for smarter and more sustainable farming practices in India.
